@@ -3,7 +3,7 @@ cd my-new-project
 
 uv venv --python 3.10
 
-uv add jupyter ipykernel pandas
+uv add jupyter ipykernel pandas fastapi uvicorn transformers torch
 
 uv run python -m ipykernel install --user --name=my-new-project --display-name "Python 3.10 (My New Project)"
 
